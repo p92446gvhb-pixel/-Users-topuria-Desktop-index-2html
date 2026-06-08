@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>ლიზის ახალი საიტი არის ესრომელიც ეძღვნება ნიკოლს</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #fff6fb; color: #222; }
+        header { text-align: center; margin-bottom: 24px; }
+        h1 { margin: 0 0 8px 0; }
+        p.lead { margin-top: 0; color: #555; }
+
+        /* Gallery */
+        .gallery { max-width: 980px; margin: 24px auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+        .grid a { display: block; overflow: hidden; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+        .grid img { width: 100%; height: 140px; object-fit: cover; display: block; transition: transform .25s ease; }
+        .grid a:hover img { transform: scale(1.04); }
+        .caption { text-align: center; font-size: 14px; color: #666; margin-top: 8px; }
+
+        @media (min-width: 900px) { .grid img { height: 160px; } }
+    </style>
+</head>
+<body>ამაზე გეუბნება
+    
+
+    <h1>ნიკოლი, მიყვარხარ ძალიან. ჩემი სიყვარული ხარ შენ.</h1>
+    <p>ნიკოლი, შენ ხარ ვარსკვლავი 🩷</p>
+    <p style="text-align:center; font-weight:600; font-size:20px; margin-top:8px;">ეს არის ნიკოლი — ყველაზე ლამაზი, ჩემი სიყვარული.</p>
+
+    <section class="gallery" aria-label="ფოტო გალერეა">
+        <h2 style="text-align:center;margin-top:28px;">ფოტო გალერეა</h2>
+        <p class="lead" style="text-align:center">დააჭირე აღსასრული სანახავად სრული ზომით.</p>
+        <div class="grid">
+            <a href="IMG_0407.jpeg" target="_blank" rel="noopener noreferrer">
+                <img src="IMG_0407.jpeg" alt="ფოტო 1">
+            </a>
+            <a href="IMG_7402.png" target="_blank" rel="noopener noreferrer">
+                <img src="IMG_7402.png" alt="ფოტო 2">
+            </a>
+            <a href="IMG_8863.jpeg" target="_blank" rel="noopener noreferrer">
+                <img src="IMG_8863.jpeg" alt="ფოტო 3">
+            </a>
+            <a href="IMG_8867.jpeg" target="_blank" rel="noopener noreferrer">
+                <img src="IMG_8867.jpeg" alt="ფოტო 4">
+            </a>
+            <a href="IMG_9624.jpeg" target="_blank" rel="noopener noreferrer">
+                <img src="IMG_9624.jpeg" alt="ფოტო 5">
+            </a>
+        </div>
+        <div class="caption">ჩემი სიმღერით — გაუზიარე მეგობარს!</div>
+    </section>
+
+    <section class="song" aria-label="სიმღერა" style="max-width:980px;margin:24px auto;text-align:center;">
+        <h2 style="margin-bottom:8px;">სიმღერა</h2>
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+            <iframe src="https://www.youtube.com/embed/cbJt1pbaqLM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
+        </div>
+    </section>
+</body>
+</html>
